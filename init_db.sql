@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS crud_api;
+USE crud_api;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100),
+    email VARCHAR(100)
+);
